@@ -1,9 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko"><head><script data-bard-client-injected="true">(function(firebaseConfig, initialAuthToken, appId) {
-        window.__firebase_config = firebaseConfig;
-        window.__initial_auth_token = initialAuthToken;
-        window.__app_id = appId;
-            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6ImU1MzJlZTE3NDhmMzVlYzA5NDhjNzI4ODgzMWYwYjZmZTU3OThhZWIiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIxNTk3MzY0Mjc1ODIzMDExMzYzOCIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjX2JmMzgwNDkwODA1ZjZhMjRfZTA0YWM5YjRfcGFpa19wcm9maWxlLmh0bWwtNDExIn0sImV4cCI6MTc5NjcwNzI4NywiaWF0IjoxNzk2NzAzNjg3LCJhbGciOiJSUzI1NiJ9.WAXLTGNcYcKqt6byT6RTxRkt2j9WoFiyBrWig48y9Tv2bZz1hGCBPRyufFh6Bq2llsdX6UsSPWuzDeMGj7hPsgt4QND574jDBLXqPvejQPftOo1pO8w12jS29DXrbuaQXP1gRa0zkwSen3xYfx2KDkriqlRQWlfidymPwFCAlNy8SYHROR2ZzGOiPppd_pcQR6eYp3L-Em3q7MA2rwGhmfvxEKwSCeWkC_Wu3oYPAA3yLDd1ZnKXLNAs_7IBCJB_KY1HDug2rEY30ZJ26g8vgmjQWrpl6BDgK79yXM_jl6dwKKPUQycmP3Gu7j3eJNfGpqiIZGWGa5Pc1f3rIAxkMg","c_bf380490805f6a24_e04ac9b4_paik_profile.html-411")</script><script data-bard-client-injected="true">
+<html lang="ko"><head><script data-bard-client-injected="true">
   document.addEventListener('input', (event) => {
     if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
       const clonedDoc = document.cloneNode(true);
@@ -82,53 +78,6 @@
 
     event.preventDefault();
   }, {capture: true, passive: false});
-})();</script><script data-bard-client-injected="true">(function() {
-  // Ensure this script is executed only once
-  if (window.firebaseAuthBridgeScriptLoaded) {
-    return;
-  }
-  window.firebaseAuthBridgeScriptLoaded = true;
-
-  let nextTokenPromiseId = 0;
-
-  // Stores { resolve, reject } for ongoing token requests
-  const pendingTokenPromises = {};
-
-  // Listen for messages from the Host Application
-  window.addEventListener('message', function(event) {
-
-    const messageData = event.data;
-
-  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
-      const { success, token, error, promiseId } = messageData ?? {};
-      if (pendingTokenPromises[promiseId]) {
-        if (success) {
-          pendingTokenPromises[promiseId].resolve(token);
-        } else {
-          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
-        }
-        delete pendingTokenPromises[promiseId];
-      }
-    }
-  });
-
-  // Expose a function for the Generated App to request a new Firebase token
-  window.requestNewFirebaseToken = function() {
-    const currentPromiseId = nextTokenPromiseId++;
-    const promise = new Promise((resolve, reject) => {
-      pendingTokenPromises[currentPromiseId] = { resolve, reject };
-    });
-    if (window.parent && window.parent !== window) {
-      window.parent.postMessage({
-        type: 'REQUEST_NEW_FIREBASE_TOKEN',
-        promiseId: currentPromiseId
-      }, '*');
-    } else {
-      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
-      delete pendingTokenPromises[currentPromiseId];
-    }
-    return promise;
-  };
 })();</script><script data-bard-client-injected="true">
 let realOriginalGetUserMedia = null;
 if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
@@ -476,7 +425,7 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
     }
   });
 
-}))({"textModelName":"gemini-3-flash-preview","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-3.1-flash-image","imageTransformModelName":"gemini-3-pro-image","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20","gemini-2.5-flash-preview-09-2025"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"],"deprecatedGenerateImageModelNames":["gemini-2.5-flash-image-preview","gemini-2.5-flash-image","gemini-3.1-flash-image-preview"],"deprecatedImageTransformModelNames":["gemini-3-pro-image-preview-11-2025"]})</script><script data-bard-client-injected="true">(function() {
+}))({"textModelName":"gemini-3.5-flash-lite","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-3.1-flash-image","imageTransformModelName":"gemini-3-pro-image","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20","gemini-2.5-flash-preview-09-2025","gemini-3-flash-preview","gemini-3.8-flash"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"],"deprecatedGenerateImageModelNames":["gemini-2.5-flash-image-preview","gemini-2.5-flash-image","gemini-3.1-flash-image-preview"],"deprecatedImageTransformModelNames":["gemini-3-pro-image-preview-11-2025"]})</script><script data-bard-client-injected="true">(function() {
   const OVERLAY_SELECTOR =
     'dialog[open], [role="dialog"], [role="alertdialog"], [role="menu"], [role="listbox"], [role="combobox"]';
 
@@ -962,12 +911,12 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
         </a>
       </div>
 
-      <!-- 레슨 장소 안내 (5곳 · 카카오맵 연동) -->
+      <!-- 레슨 장소 안내 (4곳 · 카카오맵 연동) -->
       <div class="mt-4">
         <div class="flex items-center justify-between mb-2">
           <h3 class="text-sm font-bold text-slate-100 flex items-center gap-1.5">
             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="map-pin" class="lucide lucide-map-pin w-4 h-4 text-amber-400"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg>
-            레슨 장소 안내 (5곳)
+            레슨 장소 안내 (4곳)
           </h3>
           <span class="text-xs text-amber-300 font-medium">누르면 카카오맵 연결</span>
         </div>
@@ -1004,13 +953,6 @@ url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMExce
             <span class="shrink-0 rounded-full bg-[#FEE500] px-2.5 py-1 text-xs font-bold text-[#191919]">카카오맵</span>
           </a>
 
-          <a href="https://map.kakao.com/link/search/%EC%B0%BD%EB%A6%89%20%ED%94%84%EB%A6%AC%EB%AF%B8%EC%96%B4%20%EA%B3%A8%ED%94%84%EC%A1%B4%ED%8C%8C%ED%81%AC" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between gap-3 px-4 py-3 hover:bg-white/5 transition">
-            <div class="min-w-0">
-              <div class="text-[14px] font-semibold text-white truncate">창릉 프리미어 골프존 파크</div>
-              <div class="text-xs text-slate-300 mt-0.5 truncate">경기 고양시 덕양구 동축로 70</div>
-            </div>
-            <span class="shrink-0 rounded-full bg-[#FEE500] px-2.5 py-1 text-xs font-bold text-[#191919]">카카오맵</span>
-          </a>
         </div>
       </div>
     </section>
